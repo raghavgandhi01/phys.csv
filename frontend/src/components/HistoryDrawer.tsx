@@ -7,7 +7,7 @@ interface Props {
 }
 
 export default function HistoryDrawer({ onLoadHistory }: Props) {
-  const { history, isDrawerOpen, setDrawerOpen, removeRecord, clearHistory } = useHistoryStore();
+  const { history, isSidebarOpen: isDrawerOpen, setSidebarOpen: setDrawerOpen, removeRecord, clearHistory } = useHistoryStore();
   const { loadSnapshot } = usePipelineStore();
 
   // Close drawer on Escape key

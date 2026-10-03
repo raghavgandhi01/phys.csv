@@ -50,7 +50,7 @@ export default function Workbench() {
 
   function handleEnhancedData(data: EnhancedData) {
     setPrefillData(data);
-    lastScenarioRef.current = data.expanded_scenario;
+    lastScenarioRef.current = data.scenario;
     setTimeout(() => {
       const btn = document.getElementById("generate-dataset-btn");
       if (btn) {
@@ -100,7 +100,7 @@ export default function Workbench() {
       savedJobIdRef.current = store.jobId;
       addRecord({
         id: store.jobId,
-        scenario: lastScenarioRef.current || prefillData?.expanded_scenario || "Custom Physical Simulation",
+        scenario: lastScenarioRef.current || prefillData?.scenario || "Custom Physical Simulation",
         target: store.formula.target || "Target",
         samples: vr.num_rows ?? 1000,
         noise_level: 0.02,
