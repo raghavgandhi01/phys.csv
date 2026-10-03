@@ -1,0 +1,24 @@
+{
+  "name": "phys.csv backend",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "forwardPorts": [8765],
+  "portsAttributes": {
+    "8765": {
+      "label": "phys.csv API",
+      "onAutoForward": "notify",
+      "visibility": "public"
+    }
+  },
+  "postCreateCommand": "pip install -r requirements.txt && python -c \"from sentence_transformers import SentenceTransformer; SentenceTransformer('BAAI/bge-large-en-v1.5')\" && echo 'Setup complete! Run: python -m uvicorn backend.app:app --host 0.0.0.0 --port 8765'",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python"],
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "bash"
+      }
+    }
+  },
+  "remoteEnv": {
+    "PYTHONUNBUFFERED": "1"
+  }
+}
