@@ -1,0 +1,12 @@
+A cricket ball launched with air resistance
+
+A cricket ball of mass 0.1559 kg and cross-sectional area 0.00364 m2 launched at sea level
+
+
+initial speed 22 to 33 m/s, launch angle 30 to 60 degrees, air density 1.2 kg/m3, drag coefficient 0.47, gravity 9.81 m/s2
+
+
+horizontal distance the ball travels
+
+
+1000

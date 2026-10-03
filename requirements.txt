@@ -1,0 +1,19 @@
+# PhysiGen dependencies
+
+# LLM — Groq (OpenAI-compatible)
+openai>=1.0.0
+
+# Symbolic math
+sympy>=1.12
+
+# Retrieval
+faiss-cpu>=1.7.4
+sentence-transformers>=2.7.0
+
+# Numerics + dataset
+numpy>=1.26.0
+scipy>=1.13.0
+pandas>=2.0.0
+
+# Utilities
+python-dotenv>=1.0.0

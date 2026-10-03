@@ -1,0 +1,171 @@
+@import "katex/dist/katex.min.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #FEEBBE;
+    background-image: radial-gradient(circle at 15% 15%, rgba(246, 205, 141, 0.45) 0%, transparent 45%),
+                      radial-gradient(circle at 85% 85%, rgba(246, 205, 141, 0.35) 0%, transparent 50%),
+                      linear-gradient(135deg, #FEEBBE 0%, #FFF8E7 50%, #FEEBBE 100%);
+    background-attachment: fixed;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #2C2825;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100vh;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  /* Prevent duplicate formula text on copy/highlight in KaTeX */
+  .katex-mathml {
+    display: none !important;
+  }
+}
+
+@layer components {
+  /* Warm Soft Card */
+  .soft-card {
+    background-color: #FFFDF9;
+    border: 1px solid rgba(234, 212, 170, 0.5);
+    border-radius: 1.25rem;
+    box-shadow: 0 4px 24px -2px rgba(214, 180, 120, 0.12), 0 2px 6px -1px rgba(214, 180, 120, 0.06);
+    transition: all 0.2s ease-in-out;
+  }
+
+  /* Legacy glass-card alias mapping to soft-card */
+  .glass-card {
+    background-color: #FFFDF9;
+    border: 1px solid rgba(234, 212, 170, 0.5);
+    border-radius: 1.25rem;
+    box-shadow: 0 4px 24px -2px rgba(214, 180, 120, 0.12);
+  }
+
+  /* Primary Action Button (Toasted Apricot) */
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.875rem;
+    font-weight: 600;
+    font-size: 0.9375rem;
+    color: #2C2825;
+    background-color: #F6CD8D;
+    border: 1px solid rgba(217, 119, 6, 0.2);
+    box-shadow: 0 2px 8px -1px rgba(214, 180, 120, 0.35);
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    cursor: pointer;
+  }
+  .btn-primary:hover:not(:disabled) {
+    background-color: #F3C379;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px -1px rgba(214, 180, 120, 0.45);
+  }
+  .btn-primary:active:not(:disabled) {
+    transform: translateY(0);
+  }
+  .btn-primary:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+
+  /* Secondary / Ghost Button */
+  .btn-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 1rem;
+    border-radius: 0.75rem;
+    font-weight: 500;
+    font-size: 0.875rem;
+    color: #68625B;
+    background-color: rgba(255, 253, 249, 0.7);
+    border: 1px solid rgba(234, 212, 170, 0.5);
+    transition: all 0.15s ease-in-out;
+    cursor: pointer;
+  }
+  .btn-ghost:hover {
+    color: #2C2825;
+    background-color: #FFFDF9;
+    border-color: #E5BC70;
+  }
+
+  /* Warm Scientific Input */
+  .input-field {
+    width: 100%;
+    border: 1px solid rgba(234, 212, 170, 0.6);
+    border-radius: 0.875rem;
+    padding: 0.75rem 1rem;
+    color: #2C2825;
+    background-color: #FFFDF9;
+    font-family: inherit;
+    font-size: 0.9375rem;
+    resize: none;
+    transition: all 0.15s ease-in-out;
+    outline: none;
+  }
+  .input-field::placeholder {
+    color: #A9A296;
+    font-size: 0.875rem;
+  }
+  .input-field:focus {
+    border-color: #E5BC70;
+    box-shadow: 0 0 0 3px rgba(246, 205, 141, 0.35);
+  }
+
+  /* Clean gradient text replacement */
+  .gradient-text {
+    color: #2C2825;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  /* Parameter Chip */
+  .param-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.625rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 500;
+    background-color: #FAF5E8;
+    color: #2C2825;
+    border: 1px solid rgba(234, 212, 170, 0.6);
+  }
+}
+
+/* Custom minimal warm scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(234, 212, 170, 0.7);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E5BC70;
+}
+
+/* KaTeX custom font override to ensure high contrast in warm theme */
+.katex {
+  color: #2C2825 !important;
+  font-size: 1.15em;
+}
+
+/* Micro-animations */
+@keyframes slide-in-bottom {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-pop-in {
+  animation: slide-in-bottom 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}

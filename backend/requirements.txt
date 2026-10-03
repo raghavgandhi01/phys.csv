@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+google-generativeai
+sympy
+numpy
+pandas
+scikit-learn
+scipy
+groq
