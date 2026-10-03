@@ -39,7 +39,7 @@ export default function Hero() {
 
         {/* Subtitle */}
         <p className="text-muted text-lg md:text-xl leading-relaxed max-w-2xl mx-auto">
-          Describe a physics scenario in plain English. PhysiGen retrieves real formulas,
+          Describe a physics scenario in plain English. phys.csv retrieves real formulas,
           composes realistic corrections, and outputs a statistically verified ML-ready CSV.
         </p>
 

@@ -50,7 +50,7 @@ export default function Generate() {
           <>
             <div>
               <h1 className="text-3xl font-heading font-bold gradient-text mb-1">Generate Dataset</h1>
-              <p className="text-muted text-sm">Describe your scenario — PhysiGen handles the physics.</p>
+              <p className="text-muted text-sm">Describe your scenario — phys.csv handles the physics.</p>
             </div>
             <EnhancerBox onEnhancedData={setPrefillData} />
             <ConversationForm

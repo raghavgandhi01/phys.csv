@@ -62,7 +62,7 @@ export default function ChatPanel({ messages, isLoading, input, setInput, onSend
           fontSize: 16, fontWeight: 700, boxShadow: '0 0 15px rgba(59,130,246,0.5)',
         }}>Φ</div>
         <div>
-          <div style={{ fontWeight: 600, fontSize: 14 }}>PhysiGen Assistant</div>
+          <div style={{ fontWeight: 600, fontSize: 14 }}>phys.csv Assistant</div>
           <div style={{ fontSize: 11, color: 'var(--text-muted)' }}>Powered by Gemini 2.0 Flash</div>
         </div>
         <div style={{

@@ -31,7 +31,7 @@ export default function Sidebar({ onSelectRecord, onNewSimulation }: Props) {
         <div className="space-y-6">
           <div className="flex items-center justify-between pt-1">
             <h1 className="font-heading font-extrabold text-2xl tracking-tight text-ink">
-              PhysiGen
+              phys.csv
             </h1>
             <button
               onClick={() => setSidebarOpen(false)}

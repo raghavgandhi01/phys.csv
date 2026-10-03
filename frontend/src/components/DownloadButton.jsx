@@ -1,4 +1,4 @@
-export default function DownloadButton({ csv, filename = 'physigen_dataset.csv' }) {
+export default function DownloadButton({ csv, filename = 'phys_dataset.csv' }) {
   if (!csv) return null;
 
   function handleDownload() {

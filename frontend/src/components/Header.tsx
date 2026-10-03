@@ -23,7 +23,7 @@ export default function Header() {
           )}
 
           <span className="font-heading font-extrabold text-xl tracking-tight text-ink">
-            PhysiGen
+            phys.csv
           </span>
           <span className="hidden sm:inline-block px-2.5 py-0.5 rounded-full text-[11px] font-mono font-medium bg-canvas-apricot/30 text-ink border border-border">
             Physics Dataset Generator
