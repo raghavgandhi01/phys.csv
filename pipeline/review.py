@@ -1,5 +1,5 @@
 """
-PhysiGen — Stage 5b: Formula Review Gate
+phys.csv — Stage 5b: Formula Review Gate
 
 A lightweight pre-generation checkpoint that verifies the composed formula
 is physically correct for the stated problem. Two-call architecture:

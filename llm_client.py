@@ -1,5 +1,5 @@
 """
-PhysiGen — LLM Client
+phys.csv — LLM Client
 Single Groq client used by all pipeline stages.
 Groq is OpenAI-compatible — same SDK, different base_url.
 """

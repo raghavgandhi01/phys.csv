@@ -1,5 +1,5 @@
 """
-PhysiGen — Entry Point
+phys.csv — Entry Point
 Run: python main.py
 Requires: GROQ_API_KEY in .env
 """

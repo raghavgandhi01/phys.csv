@@ -18,12 +18,12 @@ from fastapi.staticfiles import StaticFiles
 
 from backend.api.routes import router
 
-app = FastAPI(title="PhysiGen", version="1.0.0")
+app = FastAPI(title="phys.csv", version="1.0.0")
 
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
-    allow_credentials=True,
+    allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )

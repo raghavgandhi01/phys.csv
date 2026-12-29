@@ -1,5 +1,5 @@
 """
-PhysiGen — State Object
+phys.csv — State Object
 Central shared state passed through every pipeline stage.
 Stores ALL user-provided context — raw inputs, structured extractions,
 pipeline outputs, and miscellaneous physics context.

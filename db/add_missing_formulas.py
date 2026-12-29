@@ -1,10 +1,10 @@
 """
-Adds missing critical formulas to formulae.json and verifies with tester.
-Run from physigen root: python db/add_missing_formulas.py
+Adds missing critical formulas to db/formulae_meta.json.
+Run from repo root: python db/add_missing_formulas.py
 """
 import json, os
 
-JSON_PATH = os.path.join("VECTOR DATABASE PREP", "formulae.json")
+JSON_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "formulae_meta.json")
 
 NEW_FORMULAS = [
     {

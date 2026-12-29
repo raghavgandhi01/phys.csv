@@ -1,4 +1,4 @@
-"""PhysiGen Pipeline Stage: Generate (Numerical Dataset Generation).
+"""phys.csv Pipeline Stage: Generate (Numerical Dataset Generation).
 
 Uses the lambdified NumPy compute function produced in the Formula stage to:
 1. Sample input features uniformly across physical ranges (iterative rejection sampling).

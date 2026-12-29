@@ -22,6 +22,12 @@ backend_log.txt
 lock_debug.log
 *.log
 
+# Local archives & private notes
+_archive/
+GEMINI.md
+PHYSIGEN_STUDY_GUIDE.md
+TECHNICAL_INTERVIEW_PREP_DOSSIER.md
+
 # OS
 .DS_Store
 Thumbs.db

@@ -1,4 +1,4 @@
-"""PhysiGen Pipeline Stage: Formula (Composition & Lambdification).
+"""phys.csv Pipeline Stage: Formula (Composition & Lambdification).
 
 Receives the multi-step computation chain from the Lock stage.
 Uses SEQUENTIAL SUBSTITUTION (mirroring backend/sympy_engine.py lines 62-88)

@@ -1,5 +1,5 @@
 """
-PhysiGen — Index Builder (run once)
+phys.csv — Index Builder (run once)
 
 Reads formulae.json, builds an embedding text per formula using all
 semantically useful schema fields, embeds with BGE-large, and saves:
@@ -7,7 +7,7 @@ semantically useful schema fields, embeds with BGE-large, and saves:
   db/formulae_meta.json — formula list in the same order as the index
                           (used to map FAISS result positions back to formulas)
 
-Run from the physigen root folder:
+Run from the repo root folder:
   python db/build_index.py
 """
 
@@ -22,9 +22,9 @@ from sentence_transformers import SentenceTransformer
 
 # ── Paths ─────────────────────────────────────────────────────────────────────
 ROOT      = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-JSON_PATH = os.path.join(ROOT, "VECTOR DATABASE PREP", "formulae.json")
-IDX_PATH  = os.path.join(ROOT, "db", "formulae.index")
 META_PATH = os.path.join(ROOT, "db", "formulae_meta.json")
+JSON_PATH = META_PATH
+IDX_PATH  = os.path.join(ROOT, "db", "formulae.index")
 
 # ── Embedding model ────────────────────────────────────────────────────────────
 MODEL_NAME = "BAAI/bge-large-en-v1.5"
@@ -122,13 +122,18 @@ def main():
     index.add(embeddings)
     print(f"\n  FAISS index built — {index.ntotal} vectors, {dim} dimensions.")
 
-    # 5. Save index and metadata
+    # 5. Save index and metadata (skip overwriting metadata when input == output)
     faiss.write_index(index, IDX_PATH)
     print(f"  Index saved to: {IDX_PATH}")
 
-    with open(META_PATH, "w", encoding="utf-8") as fh:
-        json.dump(formulae, fh, ensure_ascii=False, indent=2)
-    print(f"  Metadata saved to: {META_PATH}")
+    if os.path.abspath(JSON_PATH) != os.path.abspath(META_PATH):
+        tmp_meta = f"{META_PATH}.tmp"
+        with open(tmp_meta, "w", encoding="utf-8") as fh:
+            json.dump(formulae, fh, ensure_ascii=False, indent=2)
+        os.replace(tmp_meta, META_PATH)
+        print(f"  Metadata saved to: {META_PATH}")
+    else:
+        print(f"  Metadata unchanged (input == output): {META_PATH}")
 
     print("\n✅ Index build complete. Run the pipeline.")
 

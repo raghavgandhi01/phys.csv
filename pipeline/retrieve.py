@@ -1,5 +1,5 @@
 """
-PhysiGen — Stage 3: Retrieval
+phys.csv — Stage 3: Retrieval
 
 Loads the FAISS index built by db/build_index.py and retrieves the most
 relevant formulae for this problem using the multi-query strategy designed

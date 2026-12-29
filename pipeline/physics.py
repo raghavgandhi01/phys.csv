@@ -1,5 +1,5 @@
 """
-PhysiGen — Stage 2: Physics Analysis
+phys.csv — Stage 2: Physics Analysis
 
 Takes the full problem context and produces structured outputs that map
 directly to the formula database schema fields:

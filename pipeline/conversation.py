@@ -1,5 +1,5 @@
 """
-PhysiGen — Stage 1: Conversation
+phys.csv — Stage 1: Conversation
 Collects user inputs, runs optional enhancer, extracts structured variables,
 and synthesizes a rich problem statement into state.
 
@@ -372,7 +372,7 @@ def run_conversation(state: PhysiGenState) -> PhysiGenState:
       6. Problem statement synthesis using full context
     """
     print("\n" + "═" * 54)
-    print("  PhysiGen — Problem Setup")
+    print("  phys.csv — Problem Setup")
     print("═" * 54)
 
     # complexity_level defaults to "foundational" in state — selection added later when DB is ready

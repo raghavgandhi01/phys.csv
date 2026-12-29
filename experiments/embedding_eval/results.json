@@ -1,0 +1,1840 @@
+{
+  "num_formulas": 909,
+  "num_queries": 34,
+  "batch_size": 32,
+  "index_type": "faiss.IndexFlatIP (normalized, in-memory)",
+  "models": [
+    {
+      "model": "BAAI/bge-large-en-v1.5",
+      "role": "baseline",
+      "query_prefix_used": true,
+      "embedding_dim": 1024,
+      "num_formulas": 909,
+      "num_queries": 34,
+      "recall_at_1": 0.9118,
+      "recall_at_5": 1.0,
+      "mrr": 0.951,
+      "mrr_note": "Computed over top-10 retrieved candidates (0 if outside top-10).",
+      "load_time_s": 0.81,
+      "index_build_s": 543.09,
+      "index_size_mb": 3.55,
+      "query_latency_mean_ms": 288.04,
+      "query_latency_p95_ms": 438.11,
+      "recall_at_5_by_domain": {
+        "electromagnetism": 1.0,
+        "mathematics": 1.0,
+        "mechanics": 1.0,
+        "modern_physics": 1.0,
+        "optics": 1.0,
+        "thermodynamics": 1.0,
+        "waves": 1.0
+      },
+      "misses_at_5": [],
+      "per_query": [
+        {
+          "id": "q01",
+          "domain": "mechanics",
+          "expected_ids": [
+            "mech_001"
+          ],
+          "top5": [
+            "mech_001",
+            "mech_095",
+            "mech_015",
+            "mech_016",
+            "mech_004"
+          ],
+          "top5_scores": [
+            0.7726,
+            0.7538,
+            0.7082,
+            0.6848,
+            0.6792
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 247.2
+        },
+        {
+          "id": "q02",
+          "domain": "mechanics",
+          "expected_ids": [
+            "mech_101"
+          ],
+          "top5": [
+            "mech_101",
+            "mech_104",
+            "mech_105",
+            "mech_103",
+            "mech_108"
+          ],
+          "top5_scores": [
+            0.834,
+            0.786,
+            0.7845,
+            0.7805,
+            0.7534
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 295.77
+        },
+        {
+          "id": "q03",
+          "domain": "mechanics",
+          "expected_ids": [
+            "mech_150"
+          ],
+          "top5": [
+            "mech_150",
+            "mech_151",
+            "mech_141",
+            "mech_149",
+            "mech_148"
+          ],
+          "top5_scores": [
+            0.7927,
+            0.7688,
+            0.7109,
+            0.6779,
+            0.6739
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 231.34
+        },
+        {
+          "id": "q04",
+          "domain": "mechanics",
+          "expected_ids": [
+            "mech_199"
+          ],
+          "top5": [
+            "mech_199",
+            "mech_204",
+            "mech_205",
+            "mech_206",
+            "em_043"
+          ],
+          "top5_scores": [
+            0.8365,
+            0.7332,
+            0.7119,
+            0.7118,
+            0.7099
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 262.09
+        },
+        {
+          "id": "q05",
+          "domain": "mechanics",
+          "expected_ids": [
+            "mech_248"
+          ],
+          "top5": [
+            "mech_248",
+            "mech_247",
+            "mech_250",
+            "mech_249",
+            "mech_243"
+          ],
+          "top5_scores": [
+            0.8038,
+            0.7062,
+            0.6934,
+            0.6762,
+            0.6732
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 260.29
+        },
+        {
+          "id": "q06",
+          "domain": "mechanics",
+          "expected_ids": [
+            "mech_297"
+          ],
+          "top5": [
+            "mech_297",
+            "mech_298",
+            "mech_295",
+            "mech_296",
+            "mech_302"
+          ],
+          "top5_scores": [
+            0.8423,
+            0.8211,
+            0.6821,
+            0.6218,
+            0.6206
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 249.07
+        },
+        {
+          "id": "q07",
+          "domain": "mechanics",
+          "expected_ids": [
+            "grav_036"
+          ],
+          "top5": [
+            "grav_036",
+            "grav_035",
+            "grav_030",
+            "grav_034",
+            "mech_241"
+          ],
+          "top5_scores": [
+            0.8432,
+            0.7609,
+            0.712,
+            0.7113,
+            0.6979
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 213.96
+        },
+        {
+          "id": "q08",
+          "domain": "electromagnetism",
+          "expected_ids": [
+            "em_001"
+          ],
+          "top5": [
+            "em_001",
+            "em_143",
+            "em_002",
+            "em_144",
+            "em_003"
+          ],
+          "top5_scores": [
+            0.7796,
+            0.7291,
+            0.7078,
+            0.6882,
+            0.6849
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 252.12
+        },
+        {
+          "id": "q09",
+          "domain": "electromagnetism",
+          "expected_ids": [
+            "em_028"
+          ],
+          "top5": [
+            "em_028",
+            "em_029",
+            "em_013",
+            "em_014",
+            "grav_016"
+          ],
+          "top5_scores": [
+            0.7884,
+            0.7535,
+            0.7246,
+            0.7148,
+            0.7011
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 430.54
+        },
+        {
+          "id": "q10",
+          "domain": "electromagnetism",
+          "expected_ids": [
+            "em_055"
+          ],
+          "top5": [
+            "em_055",
+            "em_154",
+            "em_153",
+            "em_149",
+            "em_054"
+          ],
+          "top5_scores": [
+            0.7495,
+            0.7181,
+            0.7076,
+            0.6958,
+            0.6837
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 452.17
+        },
+        {
+          "id": "q11",
+          "domain": "electromagnetism",
+          "expected_ids": [
+            "em_082"
+          ],
+          "top5": [
+            "em_082",
+            "em_084",
+            "em_083",
+            "em_105",
+            "em_104"
+          ],
+          "top5_scores": [
+            0.7764,
+            0.747,
+            0.7213,
+            0.703,
+            0.6925
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 321.75
+        },
+        {
+          "id": "q12",
+          "domain": "electromagnetism",
+          "expected_ids": [
+            "em_136"
+          ],
+          "top5": [
+            "em_136",
+            "em_137",
+            "em_138",
+            "em_133",
+            "em_193"
+          ],
+          "top5_scores": [
+            0.7616,
+            0.7245,
+            0.7193,
+            0.6958,
+            0.6463
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 687.58
+        },
+        {
+          "id": "q13",
+          "domain": "electromagnetism",
+          "expected_ids": [
+            "em_163"
+          ],
+          "top5": [
+            "em_163",
+            "em_188",
+            "em_162",
+            "em_178",
+            "em_161"
+          ],
+          "top5_scores": [
+            0.8082,
+            0.7376,
+            0.6987,
+            0.667,
+            0.65
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 379.02
+        },
+        {
+          "id": "q14",
+          "domain": "electromagnetism",
+          "expected_ids": [
+            "em_190"
+          ],
+          "top5": [
+            "em_190",
+            "em_192",
+            "em_165",
+            "em_191",
+            "em_189"
+          ],
+          "top5_scores": [
+            0.8457,
+            0.7142,
+            0.6774,
+            0.6643,
+            0.6554
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 313.64
+        },
+        {
+          "id": "q15",
+          "domain": "optics",
+          "expected_ids": [
+            "opt_001"
+          ],
+          "top5": [
+            "opt_001",
+            "opt_017",
+            "opt_019",
+            "opt_025",
+            "opt_027"
+          ],
+          "top5_scores": [
+            0.8259,
+            0.7176,
+            0.7135,
+            0.7011,
+            0.6981
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 283.02
+        },
+        {
+          "id": "q16",
+          "domain": "optics",
+          "expected_ids": [
+            "opt_016"
+          ],
+          "top5": [
+            "opt_016",
+            "opt_049",
+            "opt_035",
+            "opt_036",
+            "opt_032"
+          ],
+          "top5_scores": [
+            0.8928,
+            0.7545,
+            0.7412,
+            0.7385,
+            0.7319
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 327.69
+        },
+        {
+          "id": "q17",
+          "domain": "optics",
+          "expected_ids": [
+            "opt_031"
+          ],
+          "top5": [
+            "opt_033",
+            "opt_034",
+            "opt_031",
+            "opt_030",
+            "opt_038"
+          ],
+          "top5_scores": [
+            0.7883,
+            0.774,
+            0.7688,
+            0.7455,
+            0.7449
+          ],
+          "rank_in_top10": 3,
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "reciprocal_rank": 0.3333,
+          "latency_ms": 303.35
+        },
+        {
+          "id": "q18",
+          "domain": "optics",
+          "expected_ids": [
+            "opt_046"
+          ],
+          "top5": [
+            "opt_046",
+            "opt_047",
+            "opt_019",
+            "opt_036",
+            "opt_048"
+          ],
+          "top5_scores": [
+            0.8009,
+            0.7417,
+            0.719,
+            0.7122,
+            0.7071
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 255.39
+        },
+        {
+          "id": "q19",
+          "domain": "optics",
+          "expected_ids": [
+            "opt_061"
+          ],
+          "top5": [
+            "opt_061",
+            "opt_059",
+            "opt_056",
+            "opt_057",
+            "opt_067"
+          ],
+          "top5_scores": [
+            0.8359,
+            0.7966,
+            0.7836,
+            0.7755,
+            0.7582
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 262.15
+        },
+        {
+          "id": "q20",
+          "domain": "optics",
+          "expected_ids": [
+            "opt_105"
+          ],
+          "top5": [
+            "opt_105",
+            "opt_024",
+            "opt_089",
+            "opt_107",
+            "opt_091"
+          ],
+          "top5_scores": [
+            0.7558,
+            0.7015,
+            0.6989,
+            0.6987,
+            0.6939
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 254.67
+        },
+        {
+          "id": "q21",
+          "domain": "thermodynamics",
+          "expected_ids": [
+            "thermo_001"
+          ],
+          "top5": [
+            "thermo_001",
+            "thermo_012",
+            "thermo_009",
+            "thermo_010",
+            "thermo_013"
+          ],
+          "top5_scores": [
+            0.8645,
+            0.7671,
+            0.7497,
+            0.7418,
+            0.7295
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 308.74
+        },
+        {
+          "id": "q22",
+          "domain": "thermodynamics",
+          "expected_ids": [
+            "thermo_019"
+          ],
+          "top5": [
+            "thermo_019",
+            "thermo_015",
+            "thermo_018",
+            "thermo_017",
+            "thermo_027"
+          ],
+          "top5_scores": [
+            0.8567,
+            0.8139,
+            0.7863,
+            0.7505,
+            0.7467
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 294.27
+        },
+        {
+          "id": "q23",
+          "domain": "thermodynamics",
+          "expected_ids": [
+            "thermo_028"
+          ],
+          "top5": [
+            "thermo_028",
+            "thermo_014",
+            "thermo_018",
+            "thermo_015",
+            "thermo_020"
+          ],
+          "top5_scores": [
+            0.8416,
+            0.8369,
+            0.7622,
+            0.7088,
+            0.6886
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 289.88
+        },
+        {
+          "id": "q24",
+          "domain": "thermodynamics",
+          "expected_ids": [
+            "thermo_037"
+          ],
+          "top5": [
+            "thermo_037",
+            "thermo_036",
+            "thermo_034",
+            "thermo_033",
+            "thermo_039"
+          ],
+          "top5_scores": [
+            0.8757,
+            0.795,
+            0.6705,
+            0.653,
+            0.6267
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 264.0
+        },
+        {
+          "id": "q25",
+          "domain": "thermodynamics",
+          "expected_ids": [
+            "thermo_046"
+          ],
+          "top5": [
+            "thermo_045",
+            "thermo_046",
+            "thermo_049",
+            "thermo_044",
+            "thermo_050"
+          ],
+          "top5_scores": [
+            0.7999,
+            0.7699,
+            0.7361,
+            0.6713,
+            0.6659
+          ],
+          "rank_in_top10": 2,
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 235.24
+        },
+        {
+          "id": "q26",
+          "domain": "waves",
+          "expected_ids": [
+            "wave_005"
+          ],
+          "top5": [
+            "wave_005",
+            "wave_006",
+            "wave_007",
+            "wave_008",
+            "mech_283"
+          ],
+          "top5_scores": [
+            0.8204,
+            0.7905,
+            0.7758,
+            0.7408,
+            0.6776
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 227.46
+        },
+        {
+          "id": "q27",
+          "domain": "waves",
+          "expected_ids": [
+            "wave_009"
+          ],
+          "top5": [
+            "wave_009",
+            "wave_010",
+            "mech_285",
+            "wave_004",
+            "wave_026"
+          ],
+          "top5_scores": [
+            0.8381,
+            0.8016,
+            0.7403,
+            0.7316,
+            0.7246
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 259.15
+        },
+        {
+          "id": "q28",
+          "domain": "waves",
+          "expected_ids": [
+            "wave_017"
+          ],
+          "top5": [
+            "wave_016",
+            "wave_017",
+            "wave_021",
+            "wave_020",
+            "wave_026"
+          ],
+          "top5_scores": [
+            0.8535,
+            0.8505,
+            0.8445,
+            0.8372,
+            0.8331
+          ],
+          "rank_in_top10": 2,
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 216.19
+        },
+        {
+          "id": "q29",
+          "domain": "waves",
+          "expected_ids": [
+            "wave_029"
+          ],
+          "top5": [
+            "wave_029",
+            "wave_028",
+            "mech_309",
+            "mech_300",
+            "mech_301"
+          ],
+          "top5_scores": [
+            0.8082,
+            0.7621,
+            0.6489,
+            0.6392,
+            0.6342
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 202.04
+        },
+        {
+          "id": "q30",
+          "domain": "modern_physics",
+          "expected_ids": [
+            "mod_001"
+          ],
+          "top5": [
+            "mod_001",
+            "mod_005",
+            "mod_006",
+            "mod_002",
+            "mod_007"
+          ],
+          "top5_scores": [
+            0.7962,
+            0.7546,
+            0.7172,
+            0.7005,
+            0.6487
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 227.33
+        },
+        {
+          "id": "q31",
+          "domain": "modern_physics",
+          "expected_ids": [
+            "mod_025"
+          ],
+          "top5": [
+            "mod_025",
+            "mod_024",
+            "mod_029",
+            "mod_023",
+            "mod_022"
+          ],
+          "top5_scores": [
+            0.8542,
+            0.8025,
+            0.7845,
+            0.7574,
+            0.7462
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 222.84
+        },
+        {
+          "id": "q32",
+          "domain": "modern_physics",
+          "expected_ids": [
+            "mod_033"
+          ],
+          "top5": [
+            "mod_033",
+            "mod_034",
+            "mod_020",
+            "mod_028",
+            "mod_021"
+          ],
+          "top5_scores": [
+            0.7945,
+            0.6896,
+            0.6729,
+            0.6694,
+            0.6439
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 247.5
+        },
+        {
+          "id": "q33",
+          "domain": "modern_physics",
+          "expected_ids": [
+            "mod_051"
+          ],
+          "top5": [
+            "mod_051",
+            "mod_059",
+            "mod_060",
+            "mod_052",
+            "mod_053"
+          ],
+          "top5_scores": [
+            0.8703,
+            0.8316,
+            0.8084,
+            0.7713,
+            0.764
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 262.82
+        },
+        {
+          "id": "q34",
+          "domain": "mathematics",
+          "expected_ids": [
+            "mech_008"
+          ],
+          "top5": [
+            "mech_008",
+            "mech_009",
+            "mech_109",
+            "mech_259",
+            "mech_258"
+          ],
+          "top5_scores": [
+            0.7866,
+            0.7429,
+            0.5806,
+            0.5753,
+            0.5617
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 253.16
+        }
+      ]
+    },
+    {
+      "model": "sentence-transformers/all-MiniLM-L6-v2",
+      "role": "candidate",
+      "query_prefix_used": false,
+      "embedding_dim": 384,
+      "num_formulas": 909,
+      "num_queries": 34,
+      "recall_at_1": 0.9706,
+      "recall_at_5": 1.0,
+      "mrr": 0.9853,
+      "mrr_note": "Computed over top-10 retrieved candidates (0 if outside top-10).",
+      "load_time_s": 0.31,
+      "index_build_s": 22.78,
+      "index_size_mb": 1.33,
+      "query_latency_mean_ms": 19.48,
+      "query_latency_p95_ms": 23.02,
+      "recall_at_5_by_domain": {
+        "electromagnetism": 1.0,
+        "mathematics": 1.0,
+        "mechanics": 1.0,
+        "modern_physics": 1.0,
+        "optics": 1.0,
+        "thermodynamics": 1.0,
+        "waves": 1.0
+      },
+      "misses_at_5": [],
+      "per_query": [
+        {
+          "id": "q01",
+          "domain": "mechanics",
+          "expected_ids": [
+            "mech_001"
+          ],
+          "top5": [
+            "mech_001",
+            "mech_004",
+            "mech_015",
+            "mech_095",
+            "mech_002"
+          ],
+          "top5_scores": [
+            0.6601,
+            0.5625,
+            0.5594,
+            0.5378,
+            0.5354
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 18.76
+        },
+        {
+          "id": "q02",
+          "domain": "mechanics",
+          "expected_ids": [
+            "mech_101"
+          ],
+          "top5": [
+            "mech_101",
+            "mech_105",
+            "mech_102",
+            "mech_106",
+            "mech_107"
+          ],
+          "top5_scores": [
+            0.8221,
+            0.7547,
+            0.6958,
+            0.6784,
+            0.6746
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 23.01
+        },
+        {
+          "id": "q03",
+          "domain": "mechanics",
+          "expected_ids": [
+            "mech_150"
+          ],
+          "top5": [
+            "mech_150",
+            "mech_151",
+            "mech_149",
+            "mech_147",
+            "mech_148"
+          ],
+          "top5_scores": [
+            0.7404,
+            0.665,
+            0.5762,
+            0.5506,
+            0.5352
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 22.9
+        },
+        {
+          "id": "q04",
+          "domain": "mechanics",
+          "expected_ids": [
+            "mech_199"
+          ],
+          "top5": [
+            "mech_199",
+            "mech_204",
+            "mech_216",
+            "mech_200",
+            "mech_205"
+          ],
+          "top5_scores": [
+            0.7981,
+            0.643,
+            0.5723,
+            0.5498,
+            0.5476
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 18.87
+        },
+        {
+          "id": "q05",
+          "domain": "mechanics",
+          "expected_ids": [
+            "mech_248"
+          ],
+          "top5": [
+            "mech_248",
+            "mech_247",
+            "mech_126",
+            "mech_243",
+            "mech_250"
+          ],
+          "top5_scores": [
+            0.7586,
+            0.6789,
+            0.6061,
+            0.573,
+            0.5646
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 17.51
+        },
+        {
+          "id": "q06",
+          "domain": "mechanics",
+          "expected_ids": [
+            "mech_297"
+          ],
+          "top5": [
+            "mech_298",
+            "mech_297",
+            "mech_295",
+            "mech_302",
+            "mech_296"
+          ],
+          "top5_scores": [
+            0.7987,
+            0.7895,
+            0.5003,
+            0.4573,
+            0.4133
+          ],
+          "rank_in_top10": 2,
+          "hit_at_1": false,
+          "hit_at_5": true,
+          "reciprocal_rank": 0.5,
+          "latency_ms": 19.33
+        },
+        {
+          "id": "q07",
+          "domain": "mechanics",
+          "expected_ids": [
+            "grav_036"
+          ],
+          "top5": [
+            "grav_036",
+            "grav_035",
+            "grav_034",
+            "grav_030",
+            "grav_033"
+          ],
+          "top5_scores": [
+            0.7903,
+            0.736,
+            0.5864,
+            0.5378,
+            0.4662
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 16.75
+        },
+        {
+          "id": "q08",
+          "domain": "electromagnetism",
+          "expected_ids": [
+            "em_001"
+          ],
+          "top5": [
+            "em_001",
+            "em_144",
+            "em_143",
+            "em_002",
+            "em_045"
+          ],
+          "top5_scores": [
+            0.5977,
+            0.5497,
+            0.5428,
+            0.5343,
+            0.4978
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 17.36
+        },
+        {
+          "id": "q09",
+          "domain": "electromagnetism",
+          "expected_ids": [
+            "em_028"
+          ],
+          "top5": [
+            "em_028",
+            "em_029",
+            "grav_016",
+            "em_184",
+            "em_013"
+          ],
+          "top5_scores": [
+            0.655,
+            0.554,
+            0.5117,
+            0.4974,
+            0.474
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 20.62
+        },
+        {
+          "id": "q10",
+          "domain": "electromagnetism",
+          "expected_ids": [
+            "em_055"
+          ],
+          "top5": [
+            "em_055",
+            "em_136",
+            "em_149",
+            "em_187",
+            "em_058"
+          ],
+          "top5_scores": [
+            0.7279,
+            0.5536,
+            0.5375,
+            0.5331,
+            0.5173
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 20.98
+        },
+        {
+          "id": "q11",
+          "domain": "electromagnetism",
+          "expected_ids": [
+            "em_082"
+          ],
+          "top5": [
+            "em_082",
+            "em_084",
+            "em_083",
+            "em_105",
+            "em_103"
+          ],
+          "top5_scores": [
+            0.6671,
+            0.5879,
+            0.5298,
+            0.5276,
+            0.4475
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 19.67
+        },
+        {
+          "id": "q12",
+          "domain": "electromagnetism",
+          "expected_ids": [
+            "em_136"
+          ],
+          "top5": [
+            "em_136",
+            "em_138",
+            "em_137",
+            "em_133",
+            "em_193"
+          ],
+          "top5_scores": [
+            0.5534,
+            0.5386,
+            0.5333,
+            0.5103,
+            0.467
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 17.61
+        },
+        {
+          "id": "q13",
+          "domain": "electromagnetism",
+          "expected_ids": [
+            "em_163"
+          ],
+          "top5": [
+            "em_163",
+            "em_188",
+            "em_162",
+            "em_161",
+            "em_175"
+          ],
+          "top5_scores": [
+            0.7604,
+            0.5967,
+            0.5497,
+            0.4995,
+            0.4561
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 18.65
+        },
+        {
+          "id": "q14",
+          "domain": "electromagnetism",
+          "expected_ids": [
+            "em_190"
+          ],
+          "top5": [
+            "em_190",
+            "em_192",
+            "em_191",
+            "em_186",
+            "em_193"
+          ],
+          "top5_scores": [
+            0.795,
+            0.5613,
+            0.4773,
+            0.4642,
+            0.4566
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 14.91
+        },
+        {
+          "id": "q15",
+          "domain": "optics",
+          "expected_ids": [
+            "opt_001"
+          ],
+          "top5": [
+            "opt_001",
+            "opt_019",
+            "mod_013",
+            "mod_016",
+            "mod_011"
+          ],
+          "top5_scores": [
+            0.743,
+            0.5391,
+            0.5362,
+            0.5136,
+            0.4981
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 21.87
+        },
+        {
+          "id": "q16",
+          "domain": "optics",
+          "expected_ids": [
+            "opt_016"
+          ],
+          "top5": [
+            "opt_016",
+            "opt_021",
+            "opt_049",
+            "opt_035",
+            "opt_032"
+          ],
+          "top5_scores": [
+            0.8571,
+            0.6489,
+            0.6482,
+            0.6401,
+            0.6302
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 30.36
+        },
+        {
+          "id": "q17",
+          "domain": "optics",
+          "expected_ids": [
+            "opt_031"
+          ],
+          "top5": [
+            "opt_031",
+            "opt_033",
+            "opt_030",
+            "opt_038",
+            "opt_026"
+          ],
+          "top5_scores": [
+            0.7681,
+            0.7657,
+            0.7019,
+            0.692,
+            0.6821
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 19.83
+        },
+        {
+          "id": "q18",
+          "domain": "optics",
+          "expected_ids": [
+            "opt_046"
+          ],
+          "top5": [
+            "opt_046",
+            "opt_048",
+            "opt_021",
+            "opt_043",
+            "opt_103"
+          ],
+          "top5_scores": [
+            0.6993,
+            0.5505,
+            0.5355,
+            0.5075,
+            0.501
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 23.03
+        },
+        {
+          "id": "q19",
+          "domain": "optics",
+          "expected_ids": [
+            "opt_061"
+          ],
+          "top5": [
+            "opt_061",
+            "opt_059",
+            "opt_056",
+            "opt_054",
+            "opt_057"
+          ],
+          "top5_scores": [
+            0.7377,
+            0.7312,
+            0.6782,
+            0.6704,
+            0.6674
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 15.96
+        },
+        {
+          "id": "q20",
+          "domain": "optics",
+          "expected_ids": [
+            "opt_105"
+          ],
+          "top5": [
+            "opt_105",
+            "opt_107",
+            "opt_093",
+            "opt_091",
+            "opt_089"
+          ],
+          "top5_scores": [
+            0.5582,
+            0.5549,
+            0.5305,
+            0.5232,
+            0.4965
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 21.62
+        },
+        {
+          "id": "q21",
+          "domain": "thermodynamics",
+          "expected_ids": [
+            "thermo_001"
+          ],
+          "top5": [
+            "thermo_001",
+            "thermo_013",
+            "thermo_012",
+            "thermo_002",
+            "thermo_022"
+          ],
+          "top5_scores": [
+            0.8258,
+            0.6743,
+            0.6247,
+            0.5998,
+            0.578
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 15.83
+        },
+        {
+          "id": "q22",
+          "domain": "thermodynamics",
+          "expected_ids": [
+            "thermo_019"
+          ],
+          "top5": [
+            "thermo_019",
+            "thermo_018",
+            "thermo_015",
+            "thermo_017",
+            "thermo_020"
+          ],
+          "top5_scores": [
+            0.8251,
+            0.6627,
+            0.6469,
+            0.6141,
+            0.5711
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 18.42
+        },
+        {
+          "id": "q23",
+          "domain": "thermodynamics",
+          "expected_ids": [
+            "thermo_028"
+          ],
+          "top5": [
+            "thermo_028",
+            "thermo_014",
+            "thermo_018",
+            "thermo_048",
+            "thermo_044"
+          ],
+          "top5_scores": [
+            0.7818,
+            0.7376,
+            0.558,
+            0.498,
+            0.4648
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 21.05
+        },
+        {
+          "id": "q24",
+          "domain": "thermodynamics",
+          "expected_ids": [
+            "thermo_037"
+          ],
+          "top5": [
+            "thermo_037",
+            "thermo_036",
+            "thermo_034",
+            "thermo_033",
+            "thermo_059"
+          ],
+          "top5_scores": [
+            0.8278,
+            0.625,
+            0.4678,
+            0.3988,
+            0.2994
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 17.33
+        },
+        {
+          "id": "q25",
+          "domain": "thermodynamics",
+          "expected_ids": [
+            "thermo_046"
+          ],
+          "top5": [
+            "thermo_046",
+            "thermo_045",
+            "thermo_044",
+            "thermo_049",
+            "thermo_048"
+          ],
+          "top5_scores": [
+            0.6795,
+            0.6418,
+            0.5056,
+            0.4815,
+            0.469
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 17.91
+        },
+        {
+          "id": "q26",
+          "domain": "waves",
+          "expected_ids": [
+            "wave_005"
+          ],
+          "top5": [
+            "wave_005",
+            "wave_007",
+            "wave_006",
+            "wave_008",
+            "mech_304"
+          ],
+          "top5_scores": [
+            0.7641,
+            0.6614,
+            0.6598,
+            0.5676,
+            0.5208
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 22.58
+        },
+        {
+          "id": "q27",
+          "domain": "waves",
+          "expected_ids": [
+            "wave_009"
+          ],
+          "top5": [
+            "wave_009",
+            "wave_010",
+            "wave_004",
+            "wave_013",
+            "wave_017"
+          ],
+          "top5_scores": [
+            0.8209,
+            0.7719,
+            0.7313,
+            0.6605,
+            0.6384
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 14.68
+        },
+        {
+          "id": "q28",
+          "domain": "waves",
+          "expected_ids": [
+            "wave_017"
+          ],
+          "top5": [
+            "wave_017",
+            "wave_016",
+            "wave_021",
+            "wave_020",
+            "wave_019"
+          ],
+          "top5_scores": [
+            0.7115,
+            0.7021,
+            0.6806,
+            0.6777,
+            0.6328
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 20.56
+        },
+        {
+          "id": "q29",
+          "domain": "waves",
+          "expected_ids": [
+            "wave_029"
+          ],
+          "top5": [
+            "wave_029",
+            "wave_028",
+            "mech_309",
+            "mech_302",
+            "mech_308"
+          ],
+          "top5_scores": [
+            0.7823,
+            0.7787,
+            0.4069,
+            0.3981,
+            0.388
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 18.65
+        },
+        {
+          "id": "q30",
+          "domain": "modern_physics",
+          "expected_ids": [
+            "mod_001"
+          ],
+          "top5": [
+            "mod_001",
+            "mod_005",
+            "mod_002",
+            "mod_006",
+            "mod_031"
+          ],
+          "top5_scores": [
+            0.6065,
+            0.5912,
+            0.5598,
+            0.4719,
+            0.3494
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 16.4
+        },
+        {
+          "id": "q31",
+          "domain": "modern_physics",
+          "expected_ids": [
+            "mod_025"
+          ],
+          "top5": [
+            "mod_025",
+            "mod_024",
+            "mod_023",
+            "mod_021",
+            "mod_029"
+          ],
+          "top5_scores": [
+            0.8219,
+            0.6592,
+            0.64,
+            0.5884,
+            0.5724
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 17.35
+        },
+        {
+          "id": "q32",
+          "domain": "modern_physics",
+          "expected_ids": [
+            "mod_033"
+          ],
+          "top5": [
+            "mod_033",
+            "mod_034",
+            "mod_028",
+            "mod_035",
+            "mod_020"
+          ],
+          "top5_scores": [
+            0.7744,
+            0.5667,
+            0.5263,
+            0.5051,
+            0.4926
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 20.76
+        },
+        {
+          "id": "q33",
+          "domain": "modern_physics",
+          "expected_ids": [
+            "mod_051"
+          ],
+          "top5": [
+            "mod_051",
+            "mod_059",
+            "mod_052",
+            "mod_060",
+            "mod_053"
+          ],
+          "top5_scores": [
+            0.797,
+            0.7288,
+            0.7169,
+            0.6904,
+            0.6593
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 21.24
+        },
+        {
+          "id": "q34",
+          "domain": "mathematics",
+          "expected_ids": [
+            "mech_008"
+          ],
+          "top5": [
+            "mech_008",
+            "mech_009",
+            "mech_117",
+            "mech_025",
+            "mech_112"
+          ],
+          "top5_scores": [
+            0.5719,
+            0.506,
+            0.2297,
+            0.2191,
+            0.2176
+          ],
+          "rank_in_top10": 1,
+          "hit_at_1": true,
+          "hit_at_5": true,
+          "reciprocal_rank": 1.0,
+          "latency_ms": 19.83
+        }
+      ]
+    }
+  ],
+  "skipped_models": [
+    {
+      "model": "BAAI/bge-base-en-v1.5",
+      "reason": "Model 'BAAI/bge-base-en-v1.5' is not in the local HuggingFace cache. Re-run with --allow-download after confirming download size & RAM. Cache error: 'NoneType' object has no attribute 'endswith'"
+    }
+  ]
+}

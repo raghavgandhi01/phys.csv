@@ -1,5 +1,5 @@
 """
-PhysiGen — Stage 4: Lock (Multi-Formula Computation Chain)
+phys.csv — Stage 4: Lock (Multi-Formula Computation Chain)
 
 Replaces single-formula selection with a multi-step COMPUTATION CHAIN:
   Call 1 — Chain planning: LLM builds an ordered sequence of DB equations
@@ -254,7 +254,7 @@ Output ONLY valid JSON — no markdown, no explanation:
 # ══════════════════════════════════════════════════════════════════════════════
 
 def _clean_json_string(text: str) -> str:
-    """
+    r"""
     Fix the four most common LLM JSON formatting mistakes, applied in order:
 
     1. Trailing commas before } or ]  →  removed

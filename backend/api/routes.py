@@ -7,7 +7,6 @@ from typing import AsyncGenerator
 
 from fastapi import APIRouter, HTTPException
 from fastapi.responses import FileResponse, StreamingResponse
-from openai import OpenAI
 from pydantic import BaseModel, Field
 
 ROOT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
@@ -94,7 +93,7 @@ def _run_pipeline_worker(record: JobRecord, loop: asyncio.AbstractEventLoop) -> 
                 "data": {
                     "reason": (
                         f"This scenario requires numerical ODE integration "
-                        f"(due to: {ode_names}), which is outside PhysiGen's current scope. "
+                        f"(due to: {ode_names}), which is outside phys.csv's current scope. "
                         f"Try simplifying — e.g. remove air resistance, use ideal/vacuum conditions, "
                         f"or reduce to a closed-form algebraic problem."
                     )
@@ -102,7 +101,7 @@ def _run_pipeline_worker(record: JobRecord, loop: asyncio.AbstractEventLoop) -> 
             })
             raise RuntimeError(
                 f"Scope exceeded: ODE-requiring phenomena detected ({ode_names}). "
-                f"PhysiGen supports algebraic closed-form solutions only."
+                f"phys.csv supports algebraic closed-form solutions only."
             )
 
         # ── Retrieve ──────────────────────────────────────────────────────────

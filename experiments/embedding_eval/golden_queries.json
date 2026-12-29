@@ -1,0 +1,206 @@
+[
+  {
+    "id": "q01",
+    "domain": "mechanics",
+    "query": "What is the average velocity of a particle given its total displacement over an elapsed time interval?",
+    "expected_ids": ["mech_001"]
+  },
+  {
+    "id": "q02",
+    "domain": "mechanics",
+    "query": "How do you compute the tangential component of acceleration for an object moving along a circle from its radius and angular acceleration?",
+    "expected_ids": ["mech_101"]
+  },
+  {
+    "id": "q03",
+    "domain": "mechanics",
+    "query": "Where is the center of mass of a solid uniform cone located above its flat base?",
+    "expected_ids": ["mech_150"]
+  },
+  {
+    "id": "q04",
+    "domain": "mechanics",
+    "query": "Formula for the magnitude of torque produced by a force applied at a distance from a pivot at some angle",
+    "expected_ids": ["mech_199"]
+  },
+  {
+    "id": "q05",
+    "domain": "mechanics",
+    "query": "Time period of small oscillations of a rigid body swinging as a physical compound pendulum about a pivot",
+    "expected_ids": ["mech_248"]
+  },
+  {
+    "id": "q06",
+    "domain": "mechanics",
+    "query": "What is the spacing between two consecutive nodes or antinodes along a stationary standing wave?",
+    "expected_ids": ["mech_297"]
+  },
+  {
+    "id": "q07",
+    "domain": "mechanics",
+    "query": "Total mechanical energy of an orbiting satellite moving in a circular gravitational orbit",
+    "expected_ids": ["grav_036"]
+  },
+  {
+    "id": "q08",
+    "domain": "electromagnetism",
+    "query": "Vector electrostatic force between two stationary point charges placed in a dielectric medium",
+    "expected_ids": ["em_001"]
+  },
+  {
+    "id": "q09",
+    "domain": "electromagnetism",
+    "query": "Electric field strength along the symmetry axis of a uniformly charged flat circular disc",
+    "expected_ids": ["em_028"]
+  },
+  {
+    "id": "q10",
+    "domain": "electromagnetism",
+    "query": "How is instantaneous electrical current related to the time rate of flow of charge through a wire?",
+    "expected_ids": ["em_055"]
+  },
+  {
+    "id": "q11",
+    "domain": "electromagnetism",
+    "query": "Combined internal resistance when multiple electrochemical cells are connected end to end in series",
+    "expected_ids": ["em_082"]
+  },
+  {
+    "id": "q12",
+    "domain": "electromagnetism",
+    "query": "Exponentially decaying current while charging a capacitor through a resistor from a DC voltage source",
+    "expected_ids": ["em_136"]
+  },
+  {
+    "id": "q13",
+    "domain": "electromagnetism",
+    "query": "Magnetic flux density on the axis of a finite-length solenoid in terms of turns per unit length and end angles",
+    "expected_ids": ["em_163"]
+  },
+  {
+    "id": "q14",
+    "domain": "electromagnetism",
+    "query": "Energy stored in the magnetic field of an inductor carrying a steady electric current",
+    "expected_ids": ["em_190"]
+  },
+  {
+    "id": "q15",
+    "domain": "optics",
+    "query": "Relationship between angle of incidence and angle of reflection measured from the surface normal",
+    "expected_ids": ["opt_001"]
+  },
+  {
+    "id": "q16",
+    "domain": "optics",
+    "query": "Absolute refractive index of an optical medium defined using the speed of light in vacuum and in the material",
+    "expected_ids": ["opt_016"]
+  },
+  {
+    "id": "q17",
+    "domain": "optics",
+    "query": "Refractive index of a triangular glass prism from its apex angle and angle of minimum deviation",
+    "expected_ids": ["opt_031"]
+  },
+  {
+    "id": "q18",
+    "domain": "optics",
+    "query": "Equation for refraction of light across a single curved spherical interface between two media of different refractive indices",
+    "expected_ids": ["opt_046"]
+  },
+  {
+    "id": "q19",
+    "domain": "optics",
+    "query": "Angular magnifying power of a compound microscope when the final image is focused at the near point",
+    "expected_ids": ["opt_061"]
+  },
+  {
+    "id": "q20",
+    "domain": "optics",
+    "query": "Fringe shift in Young's double slit interference when a thin transparent slab is placed in one light path",
+    "expected_ids": ["opt_105"]
+  },
+  {
+    "id": "q21",
+    "domain": "thermodynamics",
+    "query": "Total translational kinetic energy of molecules in an ideal gas from pressure, volume, or temperature",
+    "expected_ids": ["thermo_001"]
+  },
+  {
+    "id": "q22",
+    "domain": "thermodynamics",
+    "query": "Internal energy change of an ideal gas during a constant-pressure isobaric process using molar specific heat at constant volume",
+    "expected_ids": ["thermo_019"]
+  },
+  {
+    "id": "q23",
+    "domain": "thermodynamics",
+    "query": "Work done by an ideal gas undergoing a reversible adiabatic expansion or compression from initial and final temperatures",
+    "expected_ids": ["thermo_028"]
+  },
+  {
+    "id": "q24",
+    "domain": "thermodynamics",
+    "query": "Coefficient of performance of an ideal Carnot refrigerator in terms of cold and hot reservoir temperatures",
+    "expected_ids": ["thermo_037"]
+  },
+  {
+    "id": "q25",
+    "domain": "thermodynamics",
+    "query": "Superficial thermal expansion giving the new surface area of a solid plate after heating",
+    "expected_ids": ["thermo_046"]
+  },
+  {
+    "id": "q26",
+    "domain": "waves",
+    "query": "Speed of sound propagation through a medium from its elastic modulus and mass density",
+    "expected_ids": ["wave_005"]
+  },
+  {
+    "id": "q27",
+    "domain": "waves",
+    "query": "Mean acoustic intensity carried by a sinusoidal sound wave from amplitude, frequency, or pressure amplitude",
+    "expected_ids": ["wave_009"]
+  },
+  {
+    "id": "q28",
+    "domain": "waves",
+    "query": "Resultant pressure amplitude when two coherent sound waves interfere with a phase difference",
+    "expected_ids": ["wave_017"]
+  },
+  {
+    "id": "q29",
+    "domain": "waves",
+    "query": "Allowed harmonic resonance frequencies of an organ pipe open at both ends",
+    "expected_ids": ["wave_029"]
+  },
+  {
+    "id": "q30",
+    "domain": "modern_physics",
+    "query": "Minimum photon energy or work function required to liberate photoelectrons from a metallic surface",
+    "expected_ids": ["mod_001"]
+  },
+  {
+    "id": "q31",
+    "domain": "modern_physics",
+    "query": "Ground state electronic energy of a hydrogen atom predicted by the Bohr model",
+    "expected_ids": ["mod_025"]
+  },
+  {
+    "id": "q32",
+    "domain": "modern_physics",
+    "query": "Empirical relation estimating the nuclear radius from the cube root of its atomic mass number",
+    "expected_ids": ["mod_033"]
+  },
+  {
+    "id": "q33",
+    "domain": "modern_physics",
+    "query": "AC current gain beta of a common-emitter bipolar transistor amplifier from collector and base current changes",
+    "expected_ids": ["mod_051"]
+  },
+  {
+    "id": "q34",
+    "domain": "mathematics",
+    "query": "First and second derivative test conditions for a smooth function to attain a local maximum",
+    "expected_ids": ["mech_008"]
+  }
+]

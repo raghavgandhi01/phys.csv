@@ -1,0 +1,76 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  core:
+    name: Core Checks (Fast, No PyTorch)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install lightweight validation dependencies
+        run: python -m pip install --upgrade pip && pip install sympy
+
+      - name: Syntax & warning check (active Python modules)
+        run: |
+          python -W error -m py_compile \
+            main.py state.py llm_client.py \
+            backend/__init__.py backend/app.py \
+            backend/api/__init__.py backend/api/job_store.py \
+            backend/api/routes.py backend/api/sse_emitter.py \
+            pipeline/__init__.py pipeline/conversation.py pipeline/physics.py \
+            pipeline/retrieve.py pipeline/lock.py pipeline/formula.py \
+            pipeline/review.py pipeline/generate.py pipeline/validate.py \
+            db/build_index.py db/add_missing_formulas.py db/validate_formulae.py \
+            tests/test_state.py
+
+      - name: Validate formula database schema & SymPy syntax
+        run: python db/validate_formulae.py
+
+      - name: Run offline unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Build frontend
+        working-directory: frontend
+        run: npm ci && npm run build
+
+  langgraph-wrapper:
+    name: LangGraph Wrapper Offline Tests
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install CPU-only PyTorch, runtime deps, and LangGraph
+        run: |
+          python -m pip install --upgrade pip
+          pip install --index-url https://download.pytorch.org/whl/cpu torch
+          pip install -r requirements.txt -r experiments/langgraph_wrapper/requirements-langgraph.txt
+
+      - name: Run LangGraph wrapper offline unit tests
+        run: python experiments/langgraph_wrapper/test_graph.py

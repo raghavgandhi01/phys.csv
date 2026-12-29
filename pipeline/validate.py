@@ -1,4 +1,4 @@
-"""PhysiGen Pipeline Stage: Validate (ML Quality & Statistical Verification).
+"""phys.csv Pipeline Stage: Validate (ML Quality & Statistical Verification).
 
 Loads the generated numerical CSV and executes rigorous quality checks:
 0. VARIABLE COVERAGE — hard-fail if any user-requested variable is missing
@@ -475,7 +475,7 @@ def run_validate(state: PhysiGenState) -> PhysiGenState:
 
     report_lines = [
         "=" * 64,
-        "         PhysiGen — Dataset Validation Report",
+        "         phys.csv — Dataset Validation Report",
         "=" * 64,
         f"Verdict          : {verdict} [{tier_name}]",
         f"Tier             : {verification_tier}",
